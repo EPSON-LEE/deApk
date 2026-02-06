@@ -1,0 +1,39 @@
+{
+    "$schema": "https://raw.githubusercontent.com/code-yeongyu/oh-my-opencode/master/assets/oh-my-opencode.schema.json",
+    "agents": {
+        "sisyphus": {
+            "model": "myprovider/ark-code-latest",
+            "temperature": 0.3
+        },
+        "oracle": {
+            "model": "myprovider/ark-code-latest"
+        },
+        "librarian": {
+            "model": "myprovider/ark-code-latest"
+        },
+        "explore": {
+            "model": "myprovider/ark-code-latest"
+        },
+        "prometheus": {
+            "model": "myprovider/ark-code-latest"
+        }
+    },
+    "sisyphus_agent": {
+        "disabled": false,
+        "planner_enabled": true,
+        "replace_plan": true
+    },
+    "categories": {
+        "quick": {
+            "model": "myprovider/ark-code-latest"
+        },
+        "visual-engineering": {
+            "model": "myprovider/ark-code-latest"
+        }
+    },
+    "skills": {
+        "android-deeplink-scanner": {
+            "path": "./.opencode/skills/android-deeplink-scanner"
+        }
+    }
+}

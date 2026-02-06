@@ -1,0 +1,37 @@
+{
+  "$schema": "https://raw.githubusercontent.com/code-yeongyu/oh-my-opencode/master/assets/oh-my-opencode.schema.json",
+
+  "agents": {
+    "Sisyphus": {
+      "model": "anthropic/claude-opus-4",
+      "temperature": 0.3
+    },
+    "oracle": {
+      "model": "openai/gpt-4"
+    },
+    "librarian": {
+      "model": "anthropic/claude-sonnet-4-5"
+    },
+    "explore": {
+      "model": "anthropic/claude-haiku-4-5"
+    },
+    "Prometheus (Planner)": {
+      "model": "openai/gpt-4"
+    }
+  },
+
+  "sisyphus_agent": {
+    "disabled": false,
+    "planner_enabled": true,
+    "replace_plan": true
+  },
+
+  "categories": {
+    "quick": {
+      "model": "anthropic/claude-haiku-4-5"
+    },
+    "visual-engineering": {
+      "model": "google/gemini-pro"
+    }
+  }
+}

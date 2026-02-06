@@ -1,0 +1,72 @@
+{
+  "vendors": {
+    "huawei": {
+      "name": "Huawei",
+      "filter_patterns": [
+        "^huawei\\.",
+        "^com\\.huawei\\.",
+        "^com\\.hi\\.cloud\\."
+      ],
+      "exclude_patterns": [
+        "^android\\.",
+        "^com\\.google\\.android\\.",
+        "^com\\.android\\."
+      ],
+      "device_check_command": "getprop ro.product.brand"
+    },
+    "oppo": {
+      "name": "OPPO",
+      "filter_patterns": [
+        "^com\\.oppo\\.",
+        "^com\\.heytap\\.",
+        "^com\\.coloros\\."
+      ],
+      "exclude_patterns": [
+        "^android\\.",
+        "^com\\.google\\.android\\.",
+        "^com\\.android\\."
+      ],
+      "device_check_command": "getprop ro.product.brand"
+    },
+    "xiaomi": {
+      "name": "Xiaomi",
+      "filter_patterns": [
+        "^com\\.xiaomi\\.",
+        "^com\\.miui\\.",
+        "^com\\.mi\\.home\\."
+      ],
+      "exclude_patterns": [
+        "^android\\.",
+        "^com\\.google\\.android\\.",
+        "^com\\.android\\."
+      ],
+      "device_check_command": "getprop ro.product.manufacturer"
+    },
+    "honor": {
+      "name": "Honor",
+      "filter_patterns": [
+        "^com\\.honor\\.",
+        "^com\\.hi\\.honor\\."
+      ],
+      "exclude_patterns": [
+        "^android\\.",
+        "^com\\.google\\.android\\.",
+        "^com\\.android\\."
+      ],
+      "device_check_command": "getprop ro.product.brand"
+    },
+    "vivo": {
+      "name": "vivo",
+      "filter_patterns": [
+        "^com\\.vivo\\.",
+        "^com\\.bri\\."
+      ],
+      "exclude_patterns": [
+        "^android\\.",
+        "^com\\.google\\.android\\.",
+        "^com\\.android\\."
+      ],
+      "device_check_command": "getprop ro.product.brand"
+    }
+  }
+}

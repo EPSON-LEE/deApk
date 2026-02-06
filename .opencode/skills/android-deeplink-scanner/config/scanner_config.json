@@ -1,0 +1,33 @@
+{
+  "scanner": {
+    "batch_size": 5,
+    "max_concurrent_analysis": 3,
+    "timeout_per_app": 300,
+    "temp_dir": "./temp",
+    "reports_dir": "./reports",
+    "apks_dir": "./apks"
+  },
+  "analysis": {
+    "enable_cross_file_tracking": true,
+    "enable_scope_analysis": false,
+    "confidence_threshold": "medium",
+    "skip_odex_apps": true,
+    "skip_encrypted_apks": true
+  },
+  "tools": {
+    "adb": "adb",
+    "jadx": "jadx",
+    "aapt": "aapt"
+  },
+  "output": {
+    "formats": ["json", "html"],
+    "include_source_code_snippets": true,
+    "generate_poc": true,
+    "poc_payloads": ["default", "cookie_stealer", "xss"]
+  },
+  "state": {
+    "enable_resume": true,
+    "state_file": "./scan_state.json",
+    "skip_scanned": true
+  }
+}
